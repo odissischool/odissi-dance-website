@@ -1,113 +1,217 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Odissi Dance Classes</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the beauty, grace and tradition of Odissi, the classical dance form of Odisha. Explore classes, performances and the art of Odissi.">
+  <title>Odissi Dance Academy | Learn the Art of Odissi</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Odissi Dance Academy home">
+        <!-- Replace this image with your own logo file -->
+        <img src="images/odissi-logo..png" alt="Odissi Dance logo" class="brand-logo">
+        <span>Odissi Dance</span>
+      </a>
 
-    <!-- Navigation -->
-    <header>
-        <div class="logo-container">
-    <img src="images/odissi-logo-white.png" alt="Odissi Dance Logo">
-    <h1>Odissi Dance</h1>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <div class="nav-dropdown">
+          <a href="#learning">Learning <span class="caret">▾</span></a>
+          <div class="dropdown-menu">
+            <a href="#learning">Online Classes</a>
+            <a href="#learning">Offline Classes</a>
+            <a href="#learning">Workshops</a>
+          </div>
         </div>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#classes">Classes</a>
-            <a href="#gallery">Gallery</a>
-            <a href="#videos">Videos</a>
-            <a href="#events">Events</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <!-- Home Section -->
-    <section id="home" class="hero">
-        <h1>Discover the Beauty of Odissi</h1>
-        <p>Experience the grace, rhythm and tradition
-           of Indian classical dance.</p>
-
-        <a href="#classes" class="btn">Explore Classes</a>
-    </section>
-
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Odissi</h2>
-        <p>
-            Odissi is one of the classical dance forms of India,
-            originating in Odisha. It is known for graceful
-            movements, expressive gestures and beautiful poses.
-        </p>
-    </section>
-
-    <!-- Classes Section -->
-    <section id="classes">
-        <h2>Our Dance Classes</h2>
-        <p>Learn the art and tradition of Odissi dance.</p>
-        <p>Beginner classes | Regular practice | Workshops</p>
-    </section>
-
-    
- 
-<!-- Gallery Section -->
-<section id="gallery">
-
-    <div class="gallery">
-
-        <img src="images/dance1.png" alt="Odissi dance">
-        <img src="images/dance2.png" alt="Odissi dance">
-        <img src="images/dance3.png" alt="Odissi dance">
-
-        <!-- Hidden Images -->
-        <img src="images/dance4.png" alt="Odissi dance" class="extra-image">
-        <img src="images/dance5.png" alt="Odissi dance" class="extra-image">
-        <img src="images/dance6.png" alt="Odissi dance" class="extra-image">
-
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a class="nav-contact" href="#contact">Contact us <span>→</span></a>
+      </nav>
     </div>
+  </header>
 
-    
-<a href="gallery.html" target="_blank" class="view-more-btn">
-    View More Images
-</a>
-
-
-</section>
-
-
-    <!-- Videos Section -->
-    <section id="videos">
-        <h2>Dance Videos</h2>
-        <p>Watch our dance performances and practice sessions.</p>
+  <main>
+    <!-- HERO: dark-to-blue background with dancer image on the right -->
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">LIVE TO DANCE</p>
+          <h1>Discover the Grace of <span>Odissi Dance</span></h1>
+          <p class="hero-description">
+            Explore the beauty, rhythm and expressive storytelling of Odissi,
+            one of India's classical dance traditions.
+          </p>
+          <a class="button button-light" href="#about"><span>→</span> Explore Now</a>
+        </div>
+        <div class="hero-photo">
+          <!-- Put your dancer photo at images/dance1.png, or change the filename here -->
+          <img src="images/dance1.png" alt="Odissi dancer performing a classical dance pose">
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
     </section>
 
-    <!-- Events Section -->
-    <section id="events">
-        <h2>Upcoming Events</h2>
-        <p>Workshops, performances and cultural programmes.</p>
+    <!-- ABOUT / WELCOME -->
+    <section class="welcome section" id="about">
+      <div class="welcome-image">
+        <img src="images/dance2.png" alt="Odissi dancer in traditional costume">
+      </div>
+      <div class="welcome-copy">
+        <p class="eyebrow eyebrow-dark">WELCOME</p>
+        <h2>Welcome to the World of Odissi</h2>
+        <p>
+          Odissi is a graceful Indian classical dance form known for its
+          sculptural poses, expressive gestures, rhythmic footwork and
+          beautiful storytelling. This space celebrates the practice,
+          culture and living tradition of Odissi.
+        </p>
+        <p>
+          Learn about the dance, explore photographs and videos, and discover
+          opportunities to take part in classes, workshops and performances.
+        </p>
+        <a class="button button-dark" href="#learning">Learn More <span>→</span></a>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Us</h2>
-        <p>Email: agilakrishna@gmail.com</p>
-        <p>Phone: +91-9047332837</p>
-        <p>Location: Auroville</p>
+    <!-- WHAT WE OFFER -->
+    <section class="offer section" id="learning">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-dark">EXPLORE AND LEARN</p>
+        <h2>What We Offer</h2>
+        <p>Discover different ways to experience and learn Odissi.</p>
+      </div>
+      <div class="offer-grid">
+        <a class="offer-card" href="#contact">
+          <img src="images/dance1.png" alt="Odissi dance class">
+          <span class="offer-number">01.</span>
+          <h3>Online Classes</h3>
+          <p>Learn and practise from wherever you are.</p>
+        </a>
+        <a class="offer-card offer-card-offset" href="#contact">
+          <img src="images/dance2.png" alt="Odissi dance practice">
+          <span class="offer-number">02.</span>
+          <h3>Offline Classes</h3>
+          <p>Experience guided learning in person.</p>
+        </a>
+        <a class="offer-card" href="#contact">
+          <img src="images/dance3.png" alt="Odissi dance performance">
+          <span class="offer-number">03.</span>
+          <h3>Workshops</h3>
+          <p>Explore movement, rhythm and expression.</p>
+        </a>
+        <a class="offer-card offer-card-offset" href="#contact">
+          <img src="images/dance4.png" alt="Odissi dance pose">
+          <span class="offer-number">04.</span>
+          <h3>Performances</h3>
+          <p>Celebrate the art through stage presentations.</p>
+        </a>
+      </div>
     </section>
 
-    <footer>
-        <p>© 2026 Odissi Dance Classes. All rights reserved.</p>
-    </footer>
+    <!-- WHY ODISSI -->
+    <section class="why-section section">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-dark">THE ART FORM</p>
+        <h2>Why Explore Odissi?</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-item"><span class="check">✓</span><p>Discover the heritage of an Indian classical dance tradition.</p></div>
+        <div class="why-item"><span class="check">✓</span><p>Develop rhythm, coordination and graceful movement.</p></div>
+        <div class="why-item"><span class="check">✓</span><p>Explore expressive gestures and storytelling.</p></div>
+        <div class="why-item"><span class="check">✓</span><p>Learn about music, costume and dance culture.</p></div>
+        <div class="why-item"><span class="check">✓</span><p>Build confidence through practice and presentation.</p></div>
+        <div class="why-item"><span class="check">✓</span><p>Connect with the beauty and discipline of the art.</p></div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <!-- CALL TO ACTION -->
+    <section class="cta-section">
+      <div class="cta-overlay"></div>
+      <div class="cta-content">
+        <p class="eyebrow">BEGIN YOUR JOURNEY</p>
+        <h2>Interested in Learning Odissi?</h2>
+        <p>Get in touch to know more about classes, workshops and upcoming programmes.</p>
+        <a class="button button-light" href="#contact">Contact Us <span>→</span></a>
+      </div>
+    </section>
 
+    <!-- GALLERY -->
+    <section class="gallery-section section" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-dark">MOMENTS IN MOVEMENT</p>
+        <h2>Dance Gallery</h2>
+        <p>A glimpse of Odissi dance, practice and performance.</p>
+      </div>
+      <div class="gallery-grid">
+        <a href="images/dance1.png" target="_blank"><img src="images/dance1.png" alt="Odissi dance photograph"></a>
+        <a href="images/dance2.png" target="_blank"><img src="images/dance2.png" alt="Odissi dance photograph"></a>
+        <a href="images/dance3.png" target="_blank"><img src="images/dance3.png" alt="Odissi dance photograph"></a>
+        <a href="images/dance4.png" target="_blank"><img src="images/dance4.png" alt="Odissi dance photograph"></a>
+      </div>
+      <a class="button button-dark gallery-button" href="gallery.html" target="_blank" rel="noopener">View More Images <span>→</span></a>
+    </section>
+
+   
+    <!-- CONTACT -->
+    <section class="contact-section section" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow eyebrow-dark">GET IN TOUCH</p>
+        <h2>Let's Begin Your Odissi Journey</h2>
+        <p>For class details, workshops, performances or general enquiries, please contact us.</p>
+      </div>
+      <div class="contact-card">
+        <!-- Replace the email and phone number with your actual details -->
+        <p><strong>Email</strong><br><a href="mailto:agilakrishna@gmail.com">agilakrishna@gmail.com</a></p>
+        <p><strong>Phone / WhatsApp</strong><br><a href="tel:+919047332837">+91 9047332837</a></p>
+        <a class="button button-dark" href="mailto:agilakrishna@gmail.com">Send an Enquiry <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-about">
+        <a class="brand footer-brand" href="#home">
+          <img src="images/odissi-logo.png" alt="" class="brand-logo">
+          <span>Odissi Dance</span>
+        </a>
+        <p>Celebrating the grace, rhythm and heritage of Odissi, the classical dance tradition of Odisha.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <a href="#about">About</a>
+        <a href="#learning">Learning</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+        <a href="#home">Back to top</a>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <!-- Add your own social media links below -->
+        <a href="#contact">Email us</a>
+        <a href="#contact">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="currentYear"></span> Odissi Dance. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
